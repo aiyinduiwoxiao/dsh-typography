@@ -45,13 +45,19 @@ http://127.0.0.1:3080/*
 
 ### 2. 想顺手调字号 / 行高：userscript
 
-国内用户可直接从 Gitee 主仓库安装：用 Tampermonkey / Violentmonkey 打开
+国内用户推荐路线：**Firefox 桌面版 + Violentmonkey 或 Tampermonkey**。Firefox 附加组件商店（AMO）在国内多数网络下可以访问（速度可能不稳定），Chrome 应用商店则经常打不开。
 
-https://gitee.com/ljyzp/dsh-typography/raw/master/dsh-typography.user.js
+1. 在 Firefox 打开 Firefox 附加组件商店，搜索并安装 `Violentmonkey` 或 `Tampermonkey`。
+2. 用装了扩展的浏览器打开 Gitee 主仓库的脚本链接：
+   https://gitee.com/ljyzp/dsh-typography/raw/master/dsh-typography.user.js
+   扩展会弹出脚本安装页，确认安装。
+3. 刷新 DSH 页面。脚本头部的 `@updateURL` 和 `@downloadURL` 都指向这个 Gitee 地址，之后的更新会从主仓库读取。
 
-点击安装后刷新 DSH 页面。脚本头部的 `@updateURL` 和 `@downloadURL` 也指向这个 Gitee 地址，之后的更新会从主仓库读取。
+如果 Gitee raw 链接打不开或要求登录：在仓库页面下载 `dsh-typography.user.js`，打开扩展管理面板，新建脚本后把文件内容粘贴进去保存即可。
 
-安装 `dsh-typography.user.js`（Tampermonkey / Violentmonkey），刷新 DSH 页面：
+Edge 用户可从 Edge 加载项商店安装扩展；Chrome 用户建议改用 Firefox 或 Edge，避免 Chrome 应用商店在国内打不开。完全不想装脚本管理器时，可以用上面的 `dsh-typography.css` + Stylus（Firefox 也能从 AMO 安装 Stylus），或以后使用 DSH 插件版。
+
+安装后刷新 DSH 页面：
 
 - 页面右下角（CSS Inspector 的 `☰` 上方）会出现 `Aa` 按钮；
 - 面板默认收起，点 `Aa` 展开；
