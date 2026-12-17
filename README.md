@@ -45,6 +45,12 @@ http://127.0.0.1:3080/*
 
 ### 2. 想顺手调字号 / 行高：userscript
 
+国内用户可直接从 Gitee 主仓库安装：用 Tampermonkey / Violentmonkey 打开
+
+https://gitee.com/ljyzp/dsh-typography/raw/master/dsh-typography.user.js
+
+点击安装后刷新 DSH 页面。脚本头部的 `@updateURL` 和 `@downloadURL` 也指向这个 Gitee 地址，之后的更新会从主仓库读取。
+
 安装 `dsh-typography.user.js`（Tampermonkey / Violentmonkey），刷新 DSH 页面：
 
 - 页面右下角（CSS Inspector 的 `☰` 上方）会出现 `Aa` 按钮；
