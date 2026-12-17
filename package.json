@@ -1,0 +1,20 @@
+{
+  "name": "dsh-typography",
+  "version": "1.0.6",
+  "private": true,
+  "license": "AGPL-3.0-or-later",
+  "author": "刘俊彦（字镇朴）",
+  "description": "DSH Web 轻量排版脚本：只改字号、行高和间距",
+  "repository": {
+    "type": "git",
+    "url": "https://gitee.com/ljyzp/dsh-typography.git"
+  },
+  "homepage": "https://gitee.com/ljyzp/dsh-typography",
+  "bugs": {
+    "url": "https://gitee.com/ljyzp/dsh-typography/issues"
+  },
+  "scripts": {
+    "check": "node --check dsh-typography.user.js",
+    "fixture": "python3 -m http.server 8765"
+  }
+}

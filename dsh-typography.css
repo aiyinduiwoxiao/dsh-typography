@@ -1,0 +1,71 @@
+/*
+ * DSH Typography / dsh-typography.css
+ * Copyright (C) 2026 刘俊彦（字镇朴）
+ *
+ * 本文件是 DSH Typography 的一部分。
+ * DSH Typography 是自由软件：你可以再分发之和/或依照自由软件基金会发布的
+ * GNU Affero 通用公共许可证修改之，无论是版本 3 许可证，还是（按你的决定）
+ * 任何以后版本。
+ *
+ * 发布 DSH Typography 是希望它能有用，但是并无保障；甚至连可销售和符合某个
+ * 特定目的都不保证。请参看 GNU Affero 通用公共许可证，了解详情。
+ *
+ * 你应该随程序获得一份 GNU Affero 通用公共许可证的复本。如果没有，请看
+ * LICENSE 或 <https://www.gnu.org/licenses/>。
+ *
+ * 正式许可证文本以 LICENSE 中的英文 GNU AGPL 为准。
+ */
+/* DSH Typography — 当前配置（CSS Inspector 配置 1 / 极密）
+ * Copyright (C) 2026 刘俊彦（字镇朴）
+ * SPDX-License-Identifier: AGPL-3.0-or-later
+   与 dsh-css-inspector 中的 12 条组件覆盖一致，只改字号、行高和间距。
+   选择器同时兼容当前 DSH 类名（*_markdown、.md-code-block、[data-code-block-banner]）和旧版命名。
+   同时关闭 dsh-smooth-stream 对标题 / 段落的 text-box-trim，避免单行行高被裁掉。
+   用法：Stylus 新建样式，粘贴本文件内容，Applies to 填 http://127.0.0.1:3080/*。
+   需要调整字号 / 行高时，改用 dsh-typography.user.js 的面板。 */
+
+html [class*="_markdown"] h1, html [class*="_markdown"] h2, html [class*="_markdown"] h3 {
+  margin: 12px 0 6px;
+}
+
+html [class*="_markdown"] h4 {
+  margin: 8px 0;
+}
+
+html [class*="_markdown"] h1, html [class*="_markdown"] h2, html [class*="_markdown"] h3, html [class*="_markdown"] h4 {
+  line-height: 1.15 !important;
+  text-box-trim: none !important;
+  text-box-edge: auto !important;
+}
+
+html [class*="_markdown"] p {
+  margin: 5px 0;
+}
+
+html [class*="_markdown"] p, html [class*="_markdown"] li {
+  line-height: 1.35;
+  text-box-trim: none !important;
+  text-box-edge: auto !important;
+}
+
+html [class*="_markdown"] :where(ul, ol) {
+  margin: 5px 0;
+}
+
+html [class*="_markdown"] pre {
+  margin: 5px 0;
+}
+
+html :is([data-code-block-banner], [class*="_markdown"] [class*="_banner_"]) {
+  padding: 3px 10px !important;
+  font: 10px/12px var(--dsw-font-family);
+}
+
+html :is(.md-code-block, [class*="_markdown"] [class*="_block_"]) :where(pre) {
+  padding: 6px 10px;
+  font-size: var(--dsh-content-font-size, 14px) !important;
+}
+
+html :is(.md-code-block, [class*="_markdown"] [class*="_block_"]) {
+  --dsl-code-block-content-font: var(--dsh-content-font-size, 14px)/calc(24px + var(--dsh-content-font-delta)) var(--ds-font-family-code) !important;
+}
