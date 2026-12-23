@@ -5,7 +5,7 @@
 许可：GNU Affero General Public License v3.0 或更高版本（AGPL-3.0-or-later），完整条款见 [LICENSE](LICENSE)。
 
 
-仓库：<https://github.com/aiyinduiwoxiao/dsh-typography> · <https://gitee.com/ljyzp/dsh-typography>
+仓库：<https://gitee.com/ljyzp/dsh-typography> · <https://github.com/aiyinduiwoxiao/dsh-typography>
 
 DSH CSS Inspector 的轻量排版版：只改字号、行高和段落 / 标题 / 代码块间距，不做颜色、Token 扫描、取色器、主题面板等。
 默认值复现当前 CSS Inspector 的配置（`配置 1` / `极密` 预设，12 条组件覆盖），并把这些覆盖整理成独立脚本，不依赖 CSS Inspector。
