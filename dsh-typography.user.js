@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         DSH Typography
 // @namespace    local.dsh.typography
-// @version      1.0.6
+// @version      1.0.7
 // @license      AGPL-3.0-or-later
 // @homepageURL  https://gitee.com/ljyzp/dsh-typography
 // @supportURL   https://gitee.com/ljyzp/dsh-typography/issues
@@ -39,9 +39,9 @@
 (function () {
   'use strict';
 
-  if (window.__DSH_TYPOGRAPHY__) return;
+  if (window.__DSH_TYPOGRAPHY__ || window.__DSH_TYPOGRAPHY_PLUGIN__) return;
 
-  const VERSION = '1.0.6';
+  const VERSION = '1.0.7';
   const HOST_ID = 'dsh-typography-host';
   const STYLE_ID = 'dsh-typography-style';
   const STORAGE_KEY = 'dsh-typography:settings:v1';
@@ -115,6 +115,7 @@
     inlineHeadingElements: new Set(),
     headingObserver: null,
     headingObserverRaf: 0,
+    disposed: false,
   };
 
   function init() {
@@ -124,6 +125,7 @@
     renderUI();
     exposeAPI();
     window.addEventListener('storage', onStorage);
+    window.addEventListener('dsh-typography:takeover', dispose);
   }
 
   function onStorage(event) {
@@ -131,6 +133,29 @@
     state.settings = loadSettings();
     applySettings();
     renderUI();
+  }
+
+  // DSH Web 插件接管时退出，避免页面上出现两个 Aa 面板。
+  function dispose() {
+    if (state.disposed) return;
+    state.disposed = true;
+    window.removeEventListener('storage', onStorage);
+    window.removeEventListener('dsh-typography:takeover', dispose);
+    if (state.headingObserver) {
+      state.headingObserver.disconnect();
+      state.headingObserver = null;
+    }
+    if (state.headingObserverRaf) {
+      if (typeof window.cancelAnimationFrame === 'function') window.cancelAnimationFrame(state.headingObserverRaf);
+      window.clearTimeout(state.headingObserverRaf);
+      state.headingObserverRaf = 0;
+    }
+    clearInlineHeadings();
+    if (state.ui && state.ui.host && state.ui.host.parentNode) state.ui.host.parentNode.removeChild(state.ui.host);
+    state.ui = null;
+    const style = document.getElementById(STYLE_ID);
+    if (style) style.remove();
+    if (window.__DSH_TYPOGRAPHY__ && window.__DSH_TYPOGRAPHY__.version === VERSION) delete window.__DSH_TYPOGRAPHY__;
   }
 
   function clamp(value, min, max) {
