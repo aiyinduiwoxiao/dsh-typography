@@ -5,8 +5,8 @@
 // @license      AGPL-3.0-or-later
 // @homepageURL  https://gitee.com/ljyzp/dsh-typography
 // @supportURL   https://gitee.com/ljyzp/dsh-typography/issues
-// @updateURL    https://gitee.com/ljyzp/dsh-typography/raw/master/dsh-typography.user.js
-// @downloadURL  https://gitee.com/ljyzp/dsh-typography/raw/master/dsh-typography.user.js
+// @updateURL    https://gitee.com/ljyzp/dsh-typography/raw/main/dsh-typography.user.js
+// @downloadURL  https://gitee.com/ljyzp/dsh-typography/raw/main/dsh-typography.user.js
 // @source       https://gitee.com/ljyzp/dsh-typography
 // @description  DSH Web 轻量排版脚本：只改字号、行高和段落 / 标题间距，默认复现 CSS Inspector 当前「极密」配置
 // @author       刘俊彦（字镇朴）

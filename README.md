@@ -62,7 +62,7 @@ http://127.0.0.1:3080/*
 
 1. 在 Firefox 打开 Firefox 附加组件商店，搜索并安装 `Violentmonkey` 或 `Tampermonkey`。
 2. 用装了扩展的浏览器打开 Gitee 主仓库的脚本链接：
-   https://gitee.com/ljyzp/dsh-typography/raw/master/dsh-typography.user.js
+   https://gitee.com/ljyzp/dsh-typography/raw/main/dsh-typography.user.js
    扩展会弹出脚本安装页，确认安装。
 3. 刷新 DSH 页面。脚本头部的 `@updateURL` 和 `@downloadURL` 都指向这个 Gitee 地址，之后的更新会从主仓库读取。
 
