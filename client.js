@@ -95,7 +95,7 @@
       const LINE_HEIGHT_MAX = 3;
 
       const zh = {
-        title: 'DSH 排版',
+        title: '排版',
         close: '关闭',
         fontSize: '正文字号',
         followDsh: '跟随 DSH',
@@ -111,14 +111,14 @@
         match: '当前页面命中：标题 {headings} 个 · 代码块 {blocks} 个',
         measured: '标题实测行高：{lineHeight}（字号 {fontSize}，行盒 {height}px）',
         hint: '只改字号、行高和段落 / 标题 / 代码块间距，不改颜色或其他样式。正文字号留空 = 跟随 DSH 设置。',
-        hideHint: '隐藏后可在「插件 → DSH 排版」中重新显示。',
+        hideHint: '隐藏后可在「插件 → 排版」中重新显示。',
         hideButton: '隐藏此按钮',
         showButtonTitle: '显示 Aa 按钮',
         showButtonDescription: '在页面右下角显示可打开排版面板的圆形 Aa 按钮。关闭后排版设置仍然生效，随时可以在这里重新打开。',
       };
 
       const en = {
-        title: 'DSH Typography',
+        title: 'Typography',
         close: 'Close',
         fontSize: 'Body font size',
         followDsh: 'Follow DSH',
@@ -134,7 +134,7 @@
         match: 'Matches on this page: {headings} headings · {blocks} code blocks',
         measured: 'Measured heading line height: {lineHeight} (font size {fontSize}, line box {height}px)',
         hint: 'Only font size, line height, and paragraph / heading / code-block spacing change; colors and other styles stay untouched. Leave body font size empty to follow the DSH setting.',
-        hideHint: 'Show it again later under Plugins → DSH Typography.',
+        hideHint: 'Show it again later under Plugins → Typography.',
         hideButton: 'Hide this button',
         showButtonTitle: 'Show the Aa button',
         showButtonDescription: 'Shows the round Aa button at the bottom right of the page to open the typography panel. Typography settings keep applying when it is hidden; turn this back on to show the button again.',

@@ -366,7 +366,7 @@
     '</style>',
     '<div class="ty-panel" data-role="panel" hidden>',
     '  <div class="ty-head">',
-    '    <span class="ty-title">DSH 排版</span>',
+    '    <span class="ty-title">排版</span>',
     '    <span class="ty-ver"></span>',
     '    <button type="button" class="ty-close" data-action="close" aria-label="关闭">×</button>',
     '  </div>',
@@ -400,7 +400,7 @@
     '  <div class="ty-match" data-role="match"></div>',
     '  <div class="ty-hint">只改字号、行高和段落 / 标题 / 代码块间距，不改颜色或其他样式。正文字号留空 = 跟随 DSH 设置。</div>',
     '</div>',
-    '<button type="button" class="ty-toggle" data-action="toggle-panel" title="DSH 排版" aria-label="DSH 排版">Aa</button>',
+    '<button type="button" class="ty-toggle" data-action="toggle-panel" title="排版" aria-label="排版">Aa</button>',
   ].join('\n');
 
   function createUI() {
