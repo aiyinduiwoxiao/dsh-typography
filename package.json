@@ -5,7 +5,7 @@
   "type": "module",
   "license": "AGPL-3.0-or-later",
   "author": "刘俊彦（字镇朴）",
-  "description": "DSH Web 轻量排版插件：只改字号、行高和间距，Aa 面板可隐藏，插件设置可恢复",
+  "description": "DSH Web 轻量排版插件：把代码块字号统一为正文字号，收紧行高和上下间距，让对话文字更紧凑；Aa 面板可隐藏，插件设置可恢复",
   "engines": {
     "dsh": "^0.3.0-rc.4"
   },

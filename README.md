@@ -7,8 +7,9 @@
 
 仓库：<https://gitee.com/ljyzp/dsh-typography> · <https://github.com/aiyinduiwoxiao/dsh-typography>
 
-DSH CSS Inspector 的轻量排版版：只改字号、行高和段落 / 标题 / 代码块间距，不做颜色、Token 扫描、取色器、主题面板等。
+[DSH CSS Inspector](https://gitee.com/ljyzp/dsh-css-inspector) 的轻量排版版：只改字号、行高和段落 / 标题 / 代码块间距，不做颜色、Token 扫描、取色器、主题面板等。
 默认值复现当前 CSS Inspector 的配置（`配置 1` / `极密` 预设，12 条组件覆盖），并把这些覆盖整理成独立的 DSH 插件和用户脚本，不依赖 CSS Inspector。
+整体效果是让对话文字更紧凑：**字号更统一**（代码块字号统一为正文字号，默认 14px，替代 DSH 默认的 11px）；**行距更小**（正文 / 列表行高由约 1.7 收紧到 1.35，标题行高由约 1.4–1.7 收紧到 1.15）；**整体更密**（标题、段落、列表、代码块的上下间距及代码块 banner / 内边距一并压缩，例如段落间距由 16px 变成 5px）。标题字号阶梯 h1–h3 不改，仍随 DSH 的字号设置缩放。
 
 ## 文件
 
@@ -95,6 +96,7 @@ __DSH_TYPOGRAPHY__.reset();                  // 恢复当前配置
 
 ## 与 CSS Inspector 的关系
 
+- [DSH CSS Inspector](https://gitee.com/ljyzp/dsh-css-inspector)（[GitHub](https://github.com/aiyinduiwoxiao/dsh-css-inspector)）：官方 CSS 的可视化编辑原型，负责颜色、Token 扫描、取色器、主题和组件覆盖等；本项目是它的轻量排版版，只保留字号、行高和间距，并提供 DSH 插件、用户脚本和纯 CSS 三种形式。
 - 两者互不读取对方的配置；这里默认值是从当前 CSS Inspector 配置抄过来的。
 - 同时启用且 CSS Inspector 也应用了「极密」时规则相同，会重叠但不冲突；改了这里的字号 / 行高后，不要再在 CSS Inspector 里改同一批规则。
 - 不再需要 CSS Inspector 的 `极密` 预设时，可以在 CSS Inspector 里切回「默认」或删除它的配置，只留这个脚本。

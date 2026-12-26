@@ -1,6 +1,6 @@
 {
   "meta": {
     "title": "Typography",
-    "description": "Change font size, line height, and paragraph / heading / code-block spacing. Hide the round Aa button from its panel and show it again in this plugin's settings."
+    "description": "Lightweight typography: matches code blocks to the body font size, tightens line height and paragraph / heading / code-block spacing for denser text. Hide the round Aa button from its panel and show it again in this plugin's settings."
   }
 }
